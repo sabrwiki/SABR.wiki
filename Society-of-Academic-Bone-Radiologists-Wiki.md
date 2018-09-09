@@ -1,5 +1,3 @@
-# Society of Academic Bone Radiologists Wiki 
- 
 Main SABR home page: <http://sabr.us/>
 
 ### Welcome to the SABR Wiki

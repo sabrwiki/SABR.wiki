@@ -22,7 +22,7 @@ A collection of seminal articles on various MSK topics of interest...
 
 -   [Trauma]
 
--   [Sports Medicine]
+-   [Sports Medicine](https://github.com/sabrwiki/SABR/wiki/Sports-Medicine)
 
 -   [Arthritis]
 

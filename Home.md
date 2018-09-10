@@ -8,34 +8,19 @@ Main SABR home page: <http://sabr.us/>
 
 A collection of seminal articles on various MSK topics of interest...
 
-- [Accessory Muscles](https://github.com/sabrwiki/SABR/wiki/Accessory-Muscles)
-
+-   [Accessory Muscles](https://github.com/sabrwiki/SABR/wiki/Accessory-Muscles)
 -   [Arthritis](https://github.com/sabrwiki/SABR/wiki/Accessory-Muscles)
-
 -   [Congenital](https://github.com/sabrwiki/SABR/wiki/Congenital)
 -   [Endocrine and Metabolic](https://github.com/sabrwiki/SABR/wiki/Endocrine-and-Metabolic)
-
--   [General]
-
--   [Normal Anatomy]
-
--   [Imaging of Specific Joints]
-
--   [Infection]
-
--   [Trauma]
-
+-   [General](https://github.com/sabrwiki/SABR/wiki/General)
+-   [Hematologic](https://github.com/sabrwiki/SABR/wiki/Hematologic)
+-   [Imaging of Specific Joints](https://github.com/sabrwiki/SABR/wiki/Imaging-of-Specific-Joints)
+-   [Infection](https://github.com/sabrwiki/SABR/wiki/Infection)
+-   [Interventional](https://github.com/sabrwiki/SABR/wiki/Interventional)
+-   [Normal Anatomy](https://github.com/sabrwiki/SABR/wiki/Normal-Anatomy)
+-   [Physics](https://github.com/sabrwiki/SABR/wiki/Physics)
 -   [Sports Medicine](https://github.com/sabrwiki/SABR/wiki/Sports-Medicine)
-
--   [Tumor Imaging]
-
--   [Hematologic]
-
-
--   [Ultrasound]
-
--   [Physics]
-
--   [Vascular]
-
--   [Interventional]
+-   [Trauma](https://github.com/sabrwiki/SABR/wiki/Trauma)
+-   [Tumor Imaging](https://github.com/sabrwiki/SABR/wiki/Tumor-Imaging)
+-   [Ultrasound](https://github.com/sabrwiki/SABR/wiki/Ultrasound)
+-   [Vascular](https://github.com/sabrwiki/SABR/wiki/Vascular)

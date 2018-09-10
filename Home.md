@@ -12,13 +12,14 @@ A collection of seminal articles on various MSK topics of interest...
 
 -   [Arthritis](https://github.com/sabrwiki/SABR/wiki/Accessory-Muscles)
 
+-   [Congenital](https://github.com/sabrwiki/SABR/wiki/Congenital)
+-   [Endocrine and Metabolic](https://github.com/sabrwiki/SABR/wiki/Endocrine-and-Metabolic)
+
 -   [General]
 
 -   [Normal Anatomy]
 
 -   [Imaging of Specific Joints]
-
--   [Congenital]
 
 -   [Infection]
 
@@ -30,7 +31,6 @@ A collection of seminal articles on various MSK topics of interest...
 
 -   [Hematologic]
 
--   [Endocrine and Metabolic]
 
 -   [Ultrasound]
 

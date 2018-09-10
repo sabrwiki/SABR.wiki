@@ -8,6 +8,10 @@ Main SABR home page: <http://sabr.us/>
 
 A collection of seminal articles on various MSK topics of interest...
 
+- [Accessory Muscles](https://github.com/sabrwiki/SABR/wiki/Accessory-Muscles)
+
+-   [Arthritis](https://github.com/sabrwiki/SABR/wiki/Accessory-Muscles)
+
 -   [General]
 
 -   [Normal Anatomy]
@@ -21,8 +25,6 @@ A collection of seminal articles on various MSK topics of interest...
 -   [Trauma]
 
 -   [Sports Medicine](https://github.com/sabrwiki/SABR/wiki/Sports-Medicine)
-
--   [Arthritis]
 
 -   [Tumor Imaging]
 

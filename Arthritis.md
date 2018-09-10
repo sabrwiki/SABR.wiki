@@ -10,9 +10,8 @@
 
 -   Imaging Findings in Systemic Lupus Erythematosus. Lalani TA, Kanne
     JP, Hatfield GA, Chen P. [ RadioGraphics 2004;24:1069-1086].
-    >Nice review of SLE and its imaging features throughout the body.//
+    >Nice review of SLE and its imaging features throughout the body.
 
   [ RadioGraphics 2005;25:381-398.]: http://radiographics.rsnajnls.org/cgi/content/full/25/2/381
-    "wikilink"
+
   [ RadioGraphics 2004;24:1069-1086]: http://radiographics.rsnajnls.org/cgi/content/full/24/4/1069
-    "wikilink"
